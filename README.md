@@ -2,8 +2,6 @@
 
 A simple multiple-choice quiz game with a soft **glassmorphism** look, built with **pure HTML, CSS, and JavaScript** in a single file.
 
-🎮 **Demo:** https://<username>.github.io/quiz-time/
-
 ## ✨ Features
 - 10 multiple-choice questions (general knowledge, in Indonesian)
 - Instant feedback: the correct answer is highlighted when you get it wrong
@@ -52,5 +50,3 @@ HTML5 • CSS3 (glassmorphism, backdrop-filter) • Vanilla JavaScript • Googl
 - [ ] Saved high score
 - [ ] Shuffle questions
 
-## 👤 Author
-Made by **<Your Name>** — [GitHub](https://github.com/<username>)
