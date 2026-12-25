@@ -12,7 +12,7 @@ A simple multiple-choice quiz game with a soft **glassmorphism** look, built wit
 
 ## 🚀 Getting Started
 ```bash
-git clone https://github.com/<username>/quiz-time.git
+git clone https://github.com/gitaacahyaaa/quiz-time.git
 cd quiz-time
 ```
 Open `index.html` in your browser, or use Live Server in VS Code.
